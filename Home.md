@@ -15,7 +15,7 @@
 PedsEnEx is an extended, much better `ASI` version of my previous `CLEO` version of this mod.
 
 - ~~Still requires manual mapping.~~
-- **NO LONGER REQUIRES MANUAL MAPPING!** The mod now comes with almost **100** locations configured by default!
+- **NO LONGER REQUIRES MANUAL MAPPING!** The mod now comes with **150+** locations configured by default!
 
 > Inspired by the mod `Doorway Life` by `LKBoss`.
 
