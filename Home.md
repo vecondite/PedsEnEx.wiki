@@ -5,6 +5,7 @@
 > [!IMPORTANT]
 > 📝 **This wiki was reformatted, restructured and updated by Claude (Anthropic)**, based on the original README and the mod's current source code. The mod itself and all of its content are the work of its author, `vecondite`.
 
+<img width="1365" height="767" alt="Screenshot 2026-10-03 145244" src="https://github.com/user-attachments/assets/56706e87-5b21-45bb-a977-a4da08590e7d" />
 <img width="1365" height="767" alt="PedsEnEx screenshot 1" src="https://github.com/user-attachments/assets/1b68b36c-cef0-44cb-bd27-7ac71b56a153" />
 <img width="1365" height="767" alt="PedsEnEx screenshot 2" src="https://github.com/user-attachments/assets/1d619ec6-a883-4316-8da0-8f36beb18c13" />
 
