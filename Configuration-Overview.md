@@ -24,4 +24,4 @@ Those are all the files you need to know about to configure the mod.
 | `copModels.txt` | Defines cop model IDs for each cop ID used in `locations.txt` | [Cop Models File](Cop-Models-File) |
 | `timeRanges.txt` | Defines time ranges for each `trid` used in `locations.txt` | [Time Ranges File](Time-Ranges-File) |
 
-The mod comes by default with 150+ locations. (See the screenshots on the [Home](Home) page.)
+The mod comes by default with 3 locations. (See the screenshots on the [Home](Home) page.)
