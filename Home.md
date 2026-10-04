@@ -1,0 +1,52 @@
+# PedsEnEx
+
+> A GTA:SA mod that adds ambient peds walking in and out of buildings.
+
+> [!NOTE]
+> This wiki was reformatted and restructured from the original README by **Claude** (Anthropic). Content is the original author's. ;)
+
+<img width="1365" height="767" alt="PedsEnEx screenshot 1" src="https://github.com/user-attachments/assets/1b68b36c-cef0-44cb-bd27-7ac71b56a153" />
+<img width="1365" height="767" alt="PedsEnEx screenshot 2" src="https://github.com/user-attachments/assets/1d619ec6-a883-4316-8da0-8f36beb18c13" />
+
+---
+
+## About
+
+PedsEnEx is an extended, much better `ASI` version of my previous `CLEO` version of this mod.
+
+- ~~Still requires manual mapping.~~
+- **NO LONGER REQUIRES MANUAL MAPPING!** The mod now comes with almost **100** locations configured by default!
+
+> Inspired by the mod `Doorway Life` by `LKBoss`.
+
+## Why?
+
+I loved the idea of `LKBoss`' mod, but the customizability/configuration was minimal in their version.
+
+Plus, I have added many features that were missing in both their mod and my previous `CLEO` version of this mod:
+
+- Filtering by in-game time
+- Filtering by model
+- Ability to add/remove locations
+- Cops entering interiors (if enabled) when wanted
+
+## Note on AI
+
+This was one of my first, if not the very first, C++ project. I used Gemini to learn some concepts (such as vectors), to learn how to do some things (such as reading files), and to map out certain functions from `plugin-sdk`.
+
+- AI was also used to spot bugs I didn't spot.
+- The core logic was developed by me, with the knowledge I'd attained from my previous CLEO attempt of this mod.
+
+## Wiki Contents
+
+| Page | Description |
+|------|-------------|
+| [Configuration Overview](Configuration-Overview) | Read this first: general rules and the list of config files |
+| [Locations File](Locations-File) | `locations.txt`: where and how peds spawn |
+| [Ped Models File](Ped-Models-File) | `pedModels.txt`: which ped models spawn at which locations |
+| [Cop Models File](Cop-Models-File) | `copModels.txt`: which cop models spawn at which locations |
+| [Time Ranges File](Time-Ranges-File) | `timeRanges.txt`: in-game time filtering |
+| [Credits](Credits) | Everyone who helped make this mod |
+| [Support and Contributing](Support-and-Contributing) | Help, bug reports, and license |
+
+Have fun! ❤️
