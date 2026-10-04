@@ -2,8 +2,8 @@
 
 > A GTA:SA mod that adds ambient peds walking in and out of buildings.
 
-> [!NOTE]
-> This wiki was reformatted and restructured from the original README by **Claude** (Anthropic). Content is the original author's. ;)
+> [!IMPORTANT]
+> 📝 **This wiki was reformatted, restructured and updated by Claude (Anthropic)**, based on the original README and the mod's current source code. The mod itself and all of its content are the work of its author, `vecondite`.
 
 <img width="1365" height="767" alt="PedsEnEx screenshot 1" src="https://github.com/user-attachments/assets/1b68b36c-cef0-44cb-bd27-7ac71b56a153" />
 <img width="1365" height="767" alt="PedsEnEx screenshot 2" src="https://github.com/user-attachments/assets/1d619ec6-a883-4316-8da0-8f36beb18c13" />
@@ -15,7 +15,7 @@
 PedsEnEx is an extended, much better `ASI` version of my previous `CLEO` version of this mod.
 
 - ~~Still requires manual mapping.~~
-- **NO LONGER REQUIRES MANUAL MAPPING!** The mod now comes with **150+** locations configured by default!
+- **NO LONGER REQUIRES MANUAL MAPPING!** The mod comes with over **150** locations configured by default!
 
 > Inspired by the mod `Doorway Life` by `LKBoss`.
 
@@ -28,7 +28,9 @@ Plus, I have added many features that were missing in both their mod and my prev
 - Filtering by in-game time
 - Filtering by model
 - Ability to add/remove locations
-- Cops entering interiors (if enabled) when wanted
+- Cops coming out of doors (if enabled) when you're wanted
+- Reloading all configs in-game with a cheat code
+- Optional logging and an anti-cramming fix for crowded doorways
 
 ## Note on AI
 
@@ -41,7 +43,9 @@ This was one of my first, if not the very first, C++ project. I used Gemini to l
 
 | Page | Description |
 |------|-------------|
-| [Configuration Overview](Configuration-Overview) | Read this first: general rules and the list of config files |
+| [How It Works](How-It-Works) | What the mod does each time a door "rings" |
+| [Configuration Overview](Configuration-Overview) | Read this first: general rules, file list, common pitfalls |
+| [Settings File](Settings-File) | `config.ini`: cheat code, logging, and other options |
 | [Locations File](Locations-File) | `locations.txt`: where and how peds spawn |
 | [Ped Models File](Ped-Models-File) | `pedModels.txt`: which ped models spawn at which locations |
 | [Cop Models File](Cop-Models-File) | `copModels.txt`: which cop models spawn at which locations |
@@ -50,3 +54,7 @@ This was one of my first, if not the very first, C++ project. I used Gemini to l
 | [Support and Contributing](Support-and-Contributing) | Help, bug reports, and license |
 
 Have fun! ❤️
+
+---
+
+<sub>This wiki was reformatted and updated by [Claude](https://claude.ai) (Anthropic).</sub>
